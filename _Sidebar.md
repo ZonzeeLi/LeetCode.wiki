@@ -3,13 +3,14 @@
 * [题目索引](https://github.com/ZonzeeLi/LeetCode/wiki/%E9%A2%98%E7%9B%AE%E7%B4%A2%E5%BC%95)
 * [动态规划](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92)
 * 递归 & 迭代
-  * [DFS]()
-  * [BFS]()
+  * [DFS](https://github.com/ZonzeeLi/LeetCode/wiki/DFS)
+  * [BFS](https://github.com/ZonzeeLi/LeetCode/wiki/BFS)
 * 树
-  * [二叉树]()
+  * [二叉树](https://github.com/ZonzeeLi/LeetCode/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
 * 排序
-  * [分治排序]()
-  * [快速选择排序]()
-* [图]()
+  * [分治排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%88%86%E6%B2%BB%E6%8E%92%E5%BA%8F)
+  * [快速选择排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F)
+* [图](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%9B%BE)
+* [设计](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%AE%BE%E8%AE%A1)
 * [链表](https://github.com/ZonzeeLi/LeetCode/wiki/%E9%93%BE%E8%A1%A8)
 * [字典树](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%AD%97%E5%85%B8%E6%A0%91)
