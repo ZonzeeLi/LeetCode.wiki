@@ -10,6 +10,9 @@
 * 排序
   * [分治排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%88%86%E6%B2%BB%E6%8E%92%E5%BA%8F)
   * [快速选择排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F)
+* [堆](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%A0%86)
+* [滑动窗口](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3)
+* [贪心](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%B4%AA%E5%BF%83)
 * [图](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%9B%BE)
 * [设计](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%AE%BE%E8%AE%A1)
 * [链表](https://github.com/ZonzeeLi/LeetCode/wiki/%E9%93%BE%E8%A1%A8)
