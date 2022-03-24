@@ -13,6 +13,10 @@
 * 前缀和 & 差分
   * [前缀和](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%89%8D%E7%BC%80%E5%92%8C)
   * [差分](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%B7%AE%E5%88%86)
+* 回溯 & 剪枝
+  * [回溯](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%9B%9E%E6%BA%AF)
+  * [剪枝](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%89%AA%E6%9E%9D)
+* [模拟](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%A8%A1%E6%8B%9F)
 * [堆](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%A0%86)
 * [滑动窗口](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3)
 * [贪心](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%B4%AA%E5%BF%83)
