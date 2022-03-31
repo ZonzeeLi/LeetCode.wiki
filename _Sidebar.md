@@ -26,4 +26,5 @@
 * [设计](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%AE%BE%E8%AE%A1)
 * [链表](https://github.com/ZonzeeLi/LeetCode/wiki/%E9%93%BE%E8%A1%A8)
 * [字典树](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%AD%97%E5%85%B8%E6%A0%91)
+* [红黑树](https://github.com/ZonzeeLi/LeetCode/wiki/%E7%BA%A2%E9%BB%91%E6%A0%91)
 * [数学](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%95%B0%E5%AD%A6)
