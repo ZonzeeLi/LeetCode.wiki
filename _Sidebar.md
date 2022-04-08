@@ -8,6 +8,7 @@
   * [BFS](https://github.com/ZonzeeLi/LeetCode/wiki/BFS)
 * 树
   * [二叉树](https://github.com/ZonzeeLi/LeetCode/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
+  * [N叉树](https://github.com/ZonzeeLi/LeetCode/wiki/N%E5%8F%89%E6%A0%91)
 * 排序
   * [分治排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%88%86%E6%B2%BB%E6%8E%92%E5%BA%8F)
   * [快速选择排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F)
