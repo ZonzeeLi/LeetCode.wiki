@@ -33,6 +33,7 @@
 * [设计](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%AE%BE%E8%AE%A1)
 * [数学](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%95%B0%E5%AD%A6)
 * [哈希](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%93%88%E5%B8%8C)
+* [字符串](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2)
 * 其他数据结构
   * [链表](https://github.com/ZonzeeLi/LeetCode/wiki/%E9%93%BE%E8%A1%A8)
   * [字典树](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%AD%97%E5%85%B8%E6%A0%91)
