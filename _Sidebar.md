@@ -12,6 +12,7 @@
 * 排序
   * [分治排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%88%86%E6%B2%BB%E6%8E%92%E5%BA%8F)
   * [快速选择排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F)
+  * [归并排序](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F)
 * 前缀和 & 差分
   * [前缀和](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%89%8D%E7%BC%80%E5%92%8C)
   * [差分](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%B7%AE%E5%88%86)
