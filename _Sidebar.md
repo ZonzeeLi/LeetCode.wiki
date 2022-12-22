@@ -39,6 +39,7 @@
 * [状态压缩](https://github.com/ZonzeeLi/LeetCode/wiki/%E7%8A%B6%E6%80%81%E5%8E%8B%E7%BC%A9)
 * [记忆化搜索](https://github.com/ZonzeeLi/LeetCode/wiki/%E8%AE%B0%E5%BF%86%E5%8C%96%E6%90%9C%E7%B4%A2)
 * [博弈论](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%8D%9A%E5%BC%88%E8%AE%BA)
+* [并查集]()
 * 其他数据结构和算法
   * [链表](https://github.com/ZonzeeLi/LeetCode/wiki/%E9%93%BE%E8%A1%A8)
   * [字典树](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%AD%97%E5%85%B8%E6%A0%91)
