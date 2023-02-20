@@ -23,7 +23,7 @@
 * [位运算](https://github.com/ZonzeeLi/LeetCode/wiki/%E4%BD%8D%E8%BF%90%E7%AE%97)
 * [模拟](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%A8%A1%E6%8B%9F)
 * 堆 & 栈
-  * [堆和优先队列](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%A0%86)
+  * [堆和优先队列](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%A0%86%E5%92%8C%E4%BC%98%E5%85%88%E9%98%9F%E5%88%97)
   * [栈](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%A0%88)
 * [数组](https://github.com/ZonzeeLi/LeetCode/wiki/%E6%95%B0%E7%BB%84)
 * [双指针](https://github.com/ZonzeeLi/LeetCode/wiki/%E5%8F%8C%E6%8C%87%E9%92%88)
